@@ -1,25 +1,33 @@
-### Booking App  Demo Application
+# Booking app
 
-#### How To Use
+An app where people can list places to stay and book them. This was my final project for the ALX Software Engineering programme.
 
-* Download the zip and unzip in destination of your choice.
-* Open the destination folder in VSCode and navigate to the terminal or open up the destination folder via your favourite terminal and use the commands:
-`npm install`
-followed by
-`node index.js`
-* To start the server, user should navigate to:
-`api`
-then run `npm start`
-* After on a different terminal navigate to client and run `npm run dev`.
-* Ensure you set up your MONGO_URI connection in `api/index.js`
+## What it does
 
-### Note: 
-The user should make sure they run `npm install` on both directory before running those command.
+- Lets people sign up, log in and log out
+- Lets owners add and edit places, with photos
+- Lets guests book a place and see their bookings
 
-#### Features Implemented
+## Built with
 
-Places- this app allows user to add places as well.
-Booking - allows users to book places
+React, Vite, Node.js, Express, MongoDB and Tailwind CSS
 
-Note: Due to the issue of hosting charges for such a small demo project a few compromises were made in the code to accommodate financial constraints, like the initial and subsequent data you choose to process with this app be stored on your local computer.
+## Run it
 
+You need a MongoDB database. In `api/index.js`, replace `Your MONGO_URI connection` with your own connection address.
+
+Start the server:
+
+```bash
+cd api
+npm install
+node index.js
+```
+
+In a second terminal, start the web page:
+
+```bash
+cd client
+npm install
+npm run dev
+```
